@@ -1,0 +1,51 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+excerpt: "Journal articles, papers published in conference proceedings, and working papers by Xinbo Zhang."
+---
+
+<nav aria-label="Publication sections" class="publication-sections">
+  <a href="#journal-articles">Journal articles</a> ·
+  <a href="#conference-papers">Conference papers</a> ·
+  <a href="#preprints-and-working-papers">Preprints and working papers</a>
+</nav>
+<p class="authorship-note"><sup>*</sup> Corresponding author.</p>
+
+{% assign kinds = "journal,conference" | split: "," %}
+{% for kind in kinds %}
+  {% if kind == "journal" %}
+    <h2 id="journal-articles">Journal articles</h2>
+  {% else %}
+    <h2 id="conference-papers">Papers in conference proceedings</h2>
+  {% endif %}
+  {% assign papers = site.publications | where: "kind", kind | sort: "year" | reverse %}
+  {% for paper in papers %}
+    <article class="publication-entry">
+      <h3><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></h3>
+      <p>{% include paper-authors.html work=paper %}<br>
+      <em>{{ paper.venue | escape }}</em>{% if paper.locator %}, {{ paper.locator | escape }}{% endif %} ({{ paper.year }}).
+      {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">DOI</a>{% elsif paper.source_url %}<a href="{{ paper.source_url }}">Publication record</a>{% endif %}</p>
+    </article>
+  {% endfor %}
+{% endfor %}
+
+{% assign working = site.data.research_outputs | where: "type", "working_papers" | first %}
+<h2 id="preprints-and-working-papers">{{ working.heading | escape }}</h2>
+{% for item in working.items %}
+  <article class="publication-entry">
+    <h3>{{ item.title | escape }}</h3>
+    <p>{% include paper-authors.html work=item %}<br>
+       {{ item.status | escape }}{% if item.year %} ({{ item.year }}){% endif %}.
+       {% if item.url %}<a href="{{ item.url }}">{{ item.link_label | default: "Record" | escape }}</a>{% endif %}
+       {% if item.target_journal %}<br>Target journal · <em>{{ item.target_journal | escape }}</em>{% endif %}
+       {% if item.target_conference %}<br>Target conference · <em>{{ item.target_conference | escape }}</em>{% endif %}
+       {% if item.review_journal %}<br>Under review at <em>{{ item.review_journal | escape }}</em>.{% endif %}
+       {% if item.note %}<br>{{ item.note | escape }}{% endif %}</p>
+    {% if item.preprint %}
+      <p><a href="{{ item.preprint.url | escape }}">{{ item.preprint.year }} {{ item.preprint.label | escape }} preprint</a><br>
+         {% include paper-authors.html work=item.preprint %}</p>
+    {% endif %}
+  </article>
+{% endfor %}

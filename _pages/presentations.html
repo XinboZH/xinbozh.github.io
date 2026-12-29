@@ -1,0 +1,20 @@
+---
+layout: archive
+title: "Conference presentations"
+permalink: /presentations/
+author_profile: true
+excerpt: "Conference and workshop presentations by Xinbo Zhang."
+---
+
+{% assign talks = site.data.research_outputs | where: "type", "presentations" | first %}
+{% assign years = talks.items | group_by: "year" | sort: "name" | reverse %}
+{% for year in years %}
+  {% for talk in year.items %}
+    <article class="publication-entry">
+      <h3>{{ talk.title | escape }}</h3>
+      <p>{% include paper-authors.html work=talk %}<br>
+         <em>{{ talk.venue | escape }}</em> ({{ talk.year }}).
+      </p>
+    </article>
+  {% endfor %}
+{% endfor %}

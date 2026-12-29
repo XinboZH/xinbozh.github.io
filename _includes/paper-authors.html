@@ -1,0 +1,15 @@
+{%- for author in include.work.authors -%}
+  {%- assign profile = site.data.people[author] -%}
+  {%- if author == "Xinbo Zhang" or author == "X. Zhang" -%}
+    <strong>{{ author | escape }}</strong>
+  {%- elsif profile -%}
+    <a href="{{ profile | escape }}">{{ author | escape }}</a>
+  {%- else -%}
+    {{ author | escape }}
+  {%- endif -%}
+  {%- if include.work.corresponding_authors contains author -%}
+    <sup aria-label="corresponding author">&#42;</sup>
+  {%- endif -%}
+  {%- unless forloop.last -%}{{ ", " }}{%- endunless -%}
+{%- endfor -%}
+{%- if include.work.alphabetical_authors %} <span class="authorship-note">(authors listed alphabetically by surname)</span>{% endif -%}

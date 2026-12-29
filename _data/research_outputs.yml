@@ -1,0 +1,95 @@
+# Keep public preprint author lists with their particular versions.
+# Undated working papers follow the source CV. A journal destination alone does
+# not establish submission, acceptance or publication.
+- type: working_papers
+  heading: Preprints and working papers
+  items:
+    - title: A Three-Echelon Location-Routing Problem for Metro-Based Urban Logistics
+      authors: ["Xinbo Zhang", "Meijing Zhang", "Roberto Baldacci"]
+      status: Working paper
+    - title: Closed-Loop Resolvent Optimization for the Data-Driven Online Stochastic Inventory Routing Problem
+      authors: ["Zhe Fu", "Youhua Frank Chen", "Xinbo Zhang"]
+      status: Working paper
+      corresponding_authors: ["Xinbo Zhang"]
+      target_journal: "Transportation Science"
+    - title: Closed-Loop Resolvent Optimization for Inventory Control
+      authors: ["Zhe Fu", "Youhua Frank Chen", "Xinbo Zhang"]
+      status: Working paper
+      corresponding_authors: ["Xinbo Zhang"]
+      target_journal: "INFORMS Journal on Computing"
+    - title: Optimal Energy-Efficient Scheduling for Container Cranes
+      authors: ["Xinbo Zhang", "Florian Jaehn", "Minming Li", "Yixiong Gao", "Wenhao Ma"]
+      status: Working paper
+      target_journal: "Naval Research Logistics"
+    - title: Crane Scheduling Problem with Energy Saving
+      authors: ["Yixiong Gao", "Florian Jaehn", "Minming Li", "Wenhao Ma", "Xinbo Zhang", "Yingchao Zhao"]
+      status: Conference manuscript
+      alphabetical_authors: true
+      target_conference: "COCOON 2027"
+      preprint:
+        label: arXiv
+        year: 2025
+        url: https://arxiv.org/abs/2510.10989
+        authors: ["Yixiong Gao", "Florian Jaehn", "Minming Li", "Wenhao Ma", "Xinbo Zhang"]
+    - title: Claims-Anchored Weekly Pricing Using Telematics Near-Miss Events
+      authors: ["Xinbo Zhang", "Youhua Frank Chen", "Montserrat Guillén"]
+      status: SSRN preprint
+      review_journal: "North American Actuarial Journal"
+      year: 2026
+      venue: SSRN 7226953
+      url: https://doi.org/10.2139/ssrn.7226953
+      link_label: SSRN
+    - title: "Reducing EV-ICE Cross-Subsidy under Pooled Ratemaking: A Claims-Anchored Framework with Telematics Signals"
+      authors: ["Xinbo Zhang", "Youhua Frank Chen", "Ian Weng Chan"]
+      status: Working paper
+      target_journal: "North American Actuarial Journal"
+      year: 2026
+
+- type: presentations
+  heading: Conference presentations
+  items:
+    - title: "Reducing EV-ICE Cross-Subsidy under Pooled Ratemaking: A Claims-Anchored Framework with Telematics Signals"
+      authors: ["Xinbo Zhang", "Youhua Frank Chen", "Ian Weng Chan"]
+      status: Conference presentation
+      venue: 30th Annual Conference of the Asia-Pacific Risk and Insurance Association (APRIA), Beijing
+      year: 2026
+    - title: Telematics-Driven Near-Miss Risk Prediction and Dynamic Weekly Pricing via Group Zero-Inflated Poisson Models
+      authors: ["Xinbo Zhang", "Montserrat Guillén", "Xin Li", "Youhua Frank Chen"]
+      status: Conference presentation
+      venue: POMS-HK International Conference, Shenzhen
+      year: 2026
+    - title: An Exact Algorithm for the Traveling Salesman Problem with Pickup and Delivery under Time Windows and Ride-Time Constraints
+      authors: ["Xinbo Zhang"]
+      status: Conference presentation
+      venue: INFORMS Annual Meeting, Atlanta
+      year: 2025
+    - title: Telematics-Driven Framework for Weekly Automobile Near-Miss Risk Prediction and Dynamic Pricing
+      authors: ["Xinbo Zhang"]
+      status: Conference presentation
+      venue: IEEE International Conference on Big Data, Macau
+      year: 2025
+    - title: The Stack Loading Problem with Load-Bearing Limit
+      authors: ["Xinbo Zhang", "Minming Li", "Zhou Xu", "Yingchao Zhao"]
+      status: Conference presentation
+      venue: 34th European Conference on Operational Research (EURO), Leeds
+      year: 2025
+    - title: Optimal Dispatching for Order Fulfillment
+      authors: ["Xinbo Zhang", "Yanzhi Li", "Huiqiang Mao", "Liming Li", "Xiaoqing Wang", "Yuming Deng"]
+      status: Conference presentation
+      venue: 51st International Conference on Computers and Industrial Engineering (CIE51), Sydney
+      year: 2024
+    - title: "New Insights on Stack Loading Problem: Load-Bearing and Precedence Constraints"
+      authors: ["Xinbo Zhang"]
+      status: Workshop presentation
+      venue: New Challenges in Scheduling Theory, Aussois
+      year: 2022
+    - title: Approximation Algorithms for Dynamic Slot Allocation Planning in Liner Shipping Operations
+      authors: ["Xinbo Zhang", "Eugene Y. C. Wong", "Minming Li", "Kev Ling"]
+      status: Conference presentation
+      venue: 28th Annual Conference of the International Association of Maritime Economists (IAME), Hong Kong (online)
+      year: 2020
+    - title: An Adaptive Priority-Based Heuristic Approach for Scheduling DAG Applications with Uncertainties
+      authors: ["Wei Zheng", "Xinbo Zhang", "Lu Tang", "Dongzhan Zhang", "Jinjun Chen"]
+      status: Conference presentation
+      venue: IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA), Guangzhou
+      year: 2017

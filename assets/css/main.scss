@@ -1,0 +1,62 @@
+---
+---
+
+/*
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ */
+
+@import
+    "vendor/breakpoint/breakpoint",
+
+    "themes",
+    "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
+    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
+
+    "include/mixins",
+    "vendor/susy/susy",
+
+    "layout/reset",
+    "layout/base",
+
+    "include/utilities",
+    "layout/tables",
+    "layout/buttons",
+    "layout/notices",
+    "layout/masthead",
+    "layout/navigation",
+    "layout/footer",
+    "syntax",
+
+    "layout/forms",
+
+    "layout/page",
+    "layout/archive",
+    "layout/sidebar"
+;
+.publication-entry {
+  margin: 0 0 1.2em;
+}
+.publication-entry h3 {
+  font-size: 1em;
+  margin: 0 0 .2em;
+  line-height: 1.4;
+}
+.publication-entry p {
+  margin: 0;
+  font-size: .93em;
+}
+.publication-sections {
+  font-size: .92em;
+  margin-bottom: 1.4em;
+  line-height: 1.7;
+}
+.archive h2[id] {
+  scroll-margin-top: 5rem;
+}
+
+.authorship-note {
+  font-size: .9em;
+}
